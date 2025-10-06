@@ -24,11 +24,11 @@
             Categorias
           </router-link>
           <router-link 
-            to="/settings" 
+            to="/family" 
             class="text-gray-700 hover:text-primary-600 px-3 py-2 rounded-md text-sm font-medium transition-colors"
             active-class="text-primary-600"
           >
-            Configurações
+            Família
           </router-link>
         </nav>
         
@@ -96,7 +96,7 @@
     >
       <div class="px-2 pt-2 pb-3 space-y-1">
         <router-link 
-          to="/" 
+          to="/dashboard" 
           @click="closeMobileMenu"
           class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-primary-600 hover:bg-gray-50 transition-colors"
           active-class="text-primary-600 bg-gray-50"
@@ -112,12 +112,12 @@
           Categorias
         </router-link>
         <router-link 
-          to="/settings" 
+          to="/family" 
           @click="closeMobileMenu"
           class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-primary-600 hover:bg-gray-50 transition-colors"
           active-class="text-primary-600 bg-gray-50"
         >
-          Configurações
+          Família
         </router-link>
         <div class="border-t pt-3 mt-3">
           <div class="px-3 py-2">

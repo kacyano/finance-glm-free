@@ -32,9 +32,9 @@ const router = createRouter({
       meta: { requiresAuth: true }
     },
     {
-      path: '/settings',
-      name: 'settings',
-      component: () => import('@/views/SettingsView.vue'),
+      path: '/family',
+      name: 'family',
+      component: () => import('@/views/FamilyView.vue'),
       meta: { requiresAuth: true }
     }
   ]

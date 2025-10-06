@@ -15,25 +15,8 @@
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
                 </svg>
               </div>
-              <h2 class="text-2xl font-bold text-gray-900 mb-2">Configurações</h2>
-              <p class="text-gray-600">Configure suas preferências do sistema</p>
-            </div>
-            
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8">
-              <div class="bg-primary-50 rounded-lg p-6">
-                <h3 class="text-lg font-semibold text-primary-900 mb-2">Perfil</h3>
-                <p class="text-primary-600">Gerencie seu perfil e informações pessoais</p>
-              </div>
-              
-              <div class="bg-green-50 rounded-lg p-6">
-                <h3 class="text-lg font-semibold text-green-900 mb-2">Preferências</h3>
-                <p class="text-green-600">Personalize sua experiência no sistema</p>
-              </div>
-              
-              <div class="bg-blue-50 rounded-lg p-6">
-                <h3 class="text-lg font-semibold text-blue-900 mb-2">Segurança</h3>
-                <p class="text-blue-600">Configure suas opções de segurança</p>
-              </div>
+              <h2 class="text-2xl font-bold text-gray-900 mb-2">Família</h2>
+              <p class="text-gray-600">Configurações e membros da família</p>
             </div>
           </div>
         </div>
@@ -49,7 +32,7 @@ import { useRouter } from 'vue-router'
 import TheHeader from '@/components/layout/TheHeader.vue'
 
 export default {
-  name: 'SettingsView',
+  name: 'FamilyView',
   components: {
     TheHeader
   },
