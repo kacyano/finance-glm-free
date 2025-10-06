@@ -1,25 +1,7 @@
 <template>
   <div class="min-h-screen bg-gray-50">
     <!-- Header -->
-    <header class="bg-white shadow-sm border-b">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex justify-between items-center h-16">
-          <div class="flex items-center">
-            <h1 class="text-2xl font-bold text-primary-900">Dashboard</h1>
-          </div>
-          
-          <div class="flex items-center space-x-4">
-            <span class="text-sm text-gray-700">Olá, {{ user?.name }}</span>
-            <button
-              @click="handleLogout"
-              class="btn btn-secondary text-sm"
-            >
-              Sair
-            </button>
-          </div>
-        </div>
-      </div>
-    </header>
+    <TheHeader />
 
     <!-- Main Content -->
     <main class="max-w-7xl mx-auto py-6 sm:px-6 lg:px-8">
@@ -63,9 +45,13 @@
 import { useAuthStore } from '@/stores/auth'
 import { computed } from 'vue'
 import { useRouter } from 'vue-router'
+import TheHeader from '@/components/layout/TheHeader.vue'
 
 export default {
   name: 'DashboardView',
+  components: {
+    TheHeader
+  },
   setup() {
     const authStore = useAuthStore()
     const router = useRouter()
